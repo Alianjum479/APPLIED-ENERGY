@@ -1,0 +1,35 @@
+Applied Energy
+Volume 353, Part A, 1 January 2024, 122004
+Predicting PEMFC performance from a volumetric
+image of catalyst layer structure using pore network
+modeling
+Mohammad Amin Sadeghia, Zohaib Atiq Khana,b, Mehrez Agnaoua, Leiming Huc,d,
+Shawn Littsterc, Anusorn Kongkanandc, Elliot Padgettf, David A. Mullerf, Tomislav
+Friscicg, Jeff Gosticka
+DOI: https://doi.org/10.1016/j.apenergy.2023.122004
+Full text access
+Highlights
+• A4-phase pore network model was extracted from a 3D image with 4 nm resolution.
+• Experimental polarization curves were well matched without fitting parameters.
+• Degradation due to ECSA loss was matched by deleting Pt sites from the network.
+[12pt]article [utf8]inputenc geometry a4paper, margin=1in setspace
+Abstract
+A pore-scale model of a PEMFC cathode catalyst layer was developed using
+the pore network approach and used to predict polarization behavior. A volu
+metric image of a PEMFC catalyst layer was obtained using FIB-SEM with 4 nm
+resolution in all three directions. The original image only differentiated between
+solid and void, so a simple but effective algorithm was developed to insert tightly
+packed, but non-overlapping carbon spheres into the solid phase, which were then
+decorated with catalyst sites.
+The resultant image was a 4-phase image containing void, ionomer, carbon, and
+catalyst, each in proportion to the known Pt loading, carbon-to-ionomer ratio, and
+porosity. A multiphase pore network model was extracted from this image, and
+multiphysics simulations were conducted to predict the polarization behavior of an
+operating cell. It was shown that not only can beginning of life polarization per
+formance be predicted with minimal fitting parameters, but degraded performance
+after 30k cycles was also well captured with no additional fitting. This latter result
+was accomplished by deleting catalyst sites from the network in proportion to the
+experimentally observed distribution of electrochemical surface area loss, obtained
+from TEM image of catalyst loading.
+The model included partitioning of oxygen into the ionomer phase, explicitly
+incorporating the oxygen transport resistance which dominates cell performance
